@@ -18,6 +18,42 @@ Example:
 
 > **Remember:** **DO NOT EVER REPLACE, CHANGE OR SHARE YOUR UNIQUE ID!** It contains all your license and account information!
 
+## Web Components
+
+Web components are pre defined browser sources, that can be added as sources in obs studio. These web components can be debugged with the chrome developer tools within OBS Studio.
+
+### Enable Browser Source Developer Mode
+
+In order to access the developer tools of our web components, you need to enable the remote debugging port (eg. 12345). This can be done by modify the start file of OBS Studio:
+
+```bash
+"C:\Program Files (x86)\obs-studio\bin\64bit\obs64.exe" --remote-debugging-port=12345
+```
+
+After that, you can open OBS Studio Debug Tools in web:
+
+[http://localhost:12345/](http://localhost:12345/)
+
+> **Pro Tip:** You can also control Twitch and YouTube Players within OBS Studio Web Soruces. ;)
+
+## Code Signing
+
+> **Pro Tip:** This requires our certificate. The `.exe`-files are signed by GhostZero.
+
+### Requirements
+
+- Windows 10 SDK
+- Visual Studio 2019 (optional; maybe required)
+- GlobalSign SafeNet Authentication Client
+- Install own3d media GmbH Signing Certificate (You can find them in the SafeNet Authentication Client)
+
+### Bash Script
+
+```bash
+"C:\Program Files (x86)\Windows Kits\10\App Certification Kit\signtool" sign /v /n "own3d media GmbH" /tr http://timestamp.globalsign.com/?signature=sha2 /td sha256 own3d*.exe
+pause 10
+```
+
 ## OBS: “Your Machine Token has been revoked.”
 
 1. Restart OBS Studio.
