@@ -5,6 +5,7 @@
 1. Close OBS Studio.
 2. Open the folder `%APPDATA%\obs-studio\plugin_config\own3d` (WIN+R).
 3. Open the `config.json`-file and add the `"sandbox": true,` attribute.
+4. Profilt! (Start OBS Studio)
 
 Example:
 
