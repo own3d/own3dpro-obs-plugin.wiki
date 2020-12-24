@@ -34,7 +34,7 @@ After that, you can open OBS Studio Debug Tools in web:
 
 [http://localhost:12345/](http://localhost:12345/)
 
-> **Pro Tip:** You can also control Twitch and YouTube Players within OBS Studio Web Soruces. ;)
+> **Pro Tip:** You can also control Twitch and YouTube Players within OBS Studio Browser Sources. ;)
 
 ## Code Signing
 
