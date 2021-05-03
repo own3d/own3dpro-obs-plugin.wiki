@@ -11,7 +11,7 @@ The option "OWN3D Pro" appear within the Tools Menu (Tools » OWN3D Pro) after s
 
 1. Copy Folder `own3d` to `~/.config/obs-studio/plugins`
 
-> Works on OBS 27.0.0. We build OBS Studio from source via [Debian-based Build Instructions](https://obsproject.com/wiki/install-instructions).
+> Works on OBS 27.0.0. We've build OBS Studio from source via [Debian-based Build Instructions](https://obsproject.com/wiki/install-instructions).
 
 ## Installation on MacOS 10.15 and newer
 
