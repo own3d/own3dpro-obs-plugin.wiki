@@ -1,16 +1,21 @@
 # Install OWN3D Pro
 
-:::tip
-The Plugin is currently only supported for **Windows 10 (64 bit)**, Linux (Debian-like, Ubuntu-like) or MacOS 10.15 and newer.
-:::
+> The Plugin is currently only supported for **Windows 10 (64 bit)**, Linux (Debian-like, Ubuntu-like) or MacOS 10.15 and newer.
 
-## Installation on Windows
+## Installation on Windows 10 (64 bit)
 
 We offer a signed installer, published by own3d media GmbH, for 64-bit Windows. You can download and install the latest version via [own3d.pro](https://own3d.pro/) (or here via [direct-link](https://own3d.pro/download-plugin)).
 
 Just follow the instructions of the installer. If the installer asks you if you want to use an already existing installation path, just click OK.
 The option "OWN3D Pro" appear within the Tools Menu (Tools » OWN3D Pro) after successful installation.
 
+## Installation on Linux (Debian-like, Ubuntu-like)
+
+TBD
+
+## Installation on MacOS 10.15 and newer
+
+TBD
 
 ## License Key
 
