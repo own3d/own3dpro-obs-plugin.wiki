@@ -9,7 +9,11 @@ The option "OWN3D Pro" appear within the Tools Menu (Tools » OWN3D Pro) after s
 
 ## Installation on Linux (Debian-like, Ubuntu-like)
 
-TBD
+1. Show Packet-Content of OBB.app
+2. Copy File `own3d.so` to Contents/Plugins
+3. Copy Folder `own3d` to Contents/Resources/data/obs-plugins
+
+> Tested on OBS 27.0.0. Build from source via [Debian-based Build Instructions](https://obsproject.com/wiki/install-instructions).
 
 ## Installation on MacOS 10.15 and newer
 
