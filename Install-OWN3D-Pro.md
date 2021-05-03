@@ -14,7 +14,7 @@ TBD
 ## Installation on MacOS 10.15 and newer
 
 1. Show Packet-Content of OBB.app
-2. Copy File `bin/own3d.so` to Contents/Plugins
+2. Copy File `own3d.so` to Contents/Plugins
 3. Copy Folder `own3d` to Contents/Resources/data/obs-plugins
 
 > Not tested.
