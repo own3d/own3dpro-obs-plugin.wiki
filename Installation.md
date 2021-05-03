@@ -1,6 +1,20 @@
 # Install OWN3D Pro
 
-To install OWN3D Pro, you may want to [download](https://own3d.pro/download-plugin) our latest OWN3D Pro installer. After download, just run the installer file by clicking the `.exe` file.
+:::tip
+The Plugin is currently only supported for **Windows 10 (64 bit)**, Linux (Debian-like, Ubuntu-like) or MacOS 10.15 and newer.
+:::
+
+## Installation on Windows
+
+We offer a signed installer, published by own3d media GmbH, for 64-bit Windows. You can download and install the latest version via [own3d.pro](https://own3d.pro/) (or here via [direct-link](https://own3d.pro/download-plugin)).
+
+Just follow the instructions of the installer. If the installer asks you if you want to use an already existing installation path, just click OK.
+The option "OWN3D Pro" appear within the Tools Menu (Tools » OWN3D Pro) after successful installation.
+
+
+## License Key
+
+You will need a license key to activate the OBS plugin in OBS Studio. You will find them in your [Dashboard](https://own3d.pro/dashboard#/my-subscription). Please do not share this license key with anyone. Free membership allows you to pick and choose among all free designs. Additional overlays and functions will be activated as soon as you sign up for a paid membership.
 
 # Known Bugs
 
