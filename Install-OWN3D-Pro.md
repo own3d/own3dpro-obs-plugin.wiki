@@ -1,4 +1,4 @@
-> The Plugin is currently only supported for **Windows 10 (64 bit)**, Linux (Debian-like, Ubuntu-like) or MacOS 10.15 and newer.
+> The Plugin is currently only supported for Windows 10 (64 bit), Linux (Debian-like, Ubuntu-like) or MacOS 10.15 and newer.
 
 ## Installation on Windows 10 (64 bit)
 
