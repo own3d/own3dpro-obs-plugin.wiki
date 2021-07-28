@@ -50,7 +50,7 @@ After that, you can open OBS Studio Debug Tools in web:
 ### Bash Script
 
 ```bash
-"C:\Program Files (x86)\Windows Kits\10\App Certification Kit\signtool" sign /v /n "own3d media GmbH" /tr http://timestamp.globalsign.com/?signature=sha2 /td sha256 own3d*.exe
+"C:\Program Files (x86)\Windows Kits\10\bin\10.0.20348.0\x64\signtool" sign /v /n "own3d media GmbH" /tr http://timestamp.globalsign.com/?signature=sha2 /td sha256 own3d*.exe
 pause 10
 ```
 
