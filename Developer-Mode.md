@@ -56,6 +56,23 @@ After that, you can open OBS Studio Debug Tools in web:
 pause 10
 ```
 
+### Example Response
+
+```plain
+The following certificate was selected:
+    Issued to: own3d media GmbH
+    Issued by: GlobalSign Extended Validation CodeSigning CA - SHA256 - G3
+    Expires:   Sat Aug 21 11:01:11 2021
+    SHA1 hash: C1BD4FDB8E9A01B457DDF01B6F5783A94D578F07
+
+Done Adding Additional Store
+Successfully signed: own3d-pro-1.5.0.18a4-g176c3ab2.exe
+
+Number of files successfully Signed: 1
+Number of warnings: 0
+Number of errors: 0
+```
+
 ## OBS: “Your Machine Token has been revoked.”
 
 1. Restart OBS Studio.
