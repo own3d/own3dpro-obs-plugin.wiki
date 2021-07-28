@@ -42,9 +42,9 @@ After that, you can open OBS Studio Debug Tools in web:
 
 ### Requirements
 
-- Windows 10 SDK
+- [Windows 10 SDK (10.0.20348.0), version 2104](https://drive.google.com/drive/folders/1yDLHcNfQmKbX921DARquJgVlDgrpxoUC?usp=sharing) (You only need to select **Windows SDK Signing Tools for Desktop Apps**)
 - Visual Studio 2019 (optional; maybe required)
-- GlobalSign SafeNet Authentication Client
+- [GlobalSign SAC Win x64 v10.8-R2](https://drive.google.com/drive/folders/1yDLHcNfQmKbX921DARquJgVlDgrpxoUC?usp=sharing)
 - Install own3d media GmbH Signing Certificate (You can find them in the SafeNet Authentication Client)
 
 ### Bash Script
