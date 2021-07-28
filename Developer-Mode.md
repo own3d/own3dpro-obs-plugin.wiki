@@ -43,14 +43,14 @@ After that, you can open OBS Studio Debug Tools in web:
 ### Requirements
 
 - [Windows 10 SDK (10.0.20348.0), version 2104](https://drive.google.com/drive/folders/1yDLHcNfQmKbX921DARquJgVlDgrpxoUC?usp=sharing) (You only need to select **Windows SDK Signing Tools for Desktop Apps**)
-- Visual Studio 2019 (optional; maybe required)
+- Visual Studio 2019 (optional)
 - [GlobalSign SAC Win x64 v10.8-R2](https://drive.google.com/drive/folders/1yDLHcNfQmKbX921DARquJgVlDgrpxoUC?usp=sharing)
-- Install own3d media GmbH Signing Certificate (You can find them in the SafeNet Authentication Client)
+- Install own3d media GmbH Signing Certificate (optional; You can find them in the SafeNet Authentication Client)
 
 ### Bash Script
 
 ```bash
-"C:\Program Files (x86)\Windows Kits\10\bin\10.0.20348.0\x64\signtool" sign /v /n "own3d media GmbH" /tr http://timestamp.globalsign.com/?signature=sha2 /td sha256 own3d*.exe
+"C:\Program Files (x86)\Windows Kits\10\bin\10.0.20348.0\x64\signtool" sign /v /n "own3d media GmbH" own3d*.exe
 pause 10
 ```
 
